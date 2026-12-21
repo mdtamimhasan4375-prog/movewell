@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Dashboard — MoveWell Physio, Dhaka</title>
+<meta name="description" content="Manage MoveWell Physio appointments, exercise progress, saved treatments, packs and family members.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23123524'/><path d='M28 72 L62 38 M44 36 h20 v20' stroke='%23b8e356' stroke-width='11' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+</head><body data-page="dashboard">
+<div id="siteHeader"></div>
+
+<div class="page-hero"><div class="wrap">
+<p class="crumb"><a href="index.html">Home</a> › Dashboard</p>
+<h1 id="dashHello">My dashboard</h1>
+<p>Appointments, exercise streaks, saved treatments, packs and family — everything in one place.</p></div></div>
+<section class="block" style="padding-top:40px"><div class="wrap">
+<div class="dash-grid">
+<nav class="side-nav">
+<button class="active" data-view="appointments">🗓 My appointments</button>
+<button data-view="exercises">🔥 Exercise progress</button>
+<button data-view="saved">♥ Saved treatments</button>
+<button data-view="orders">🎟 Packs &amp; orders</button>
+<button data-view="family">👨‍👩‍👧 Family members</button>
+<button data-view="profile">👤 Profile &amp; account</button>
+<a class="btn lime block" href="book.html" style="margin-top:14px">Book a session</a>
+</nav>
+<div id="dashMain"></div>
+</div></div></section>
+
+<div id="siteFooter"></div>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>

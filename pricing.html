@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing, Session Packs & Membership — MoveWell Physio, Dhaka</title>
+<meta name="description" content="Transparent physiotherapy pricing in Uttara, Dhaka: assessment ৳1,500, sessions from ৳800, packs saving up to 20%, memberships and a cost estimator.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23123524'/><path d='M28 72 L62 38 M44 36 h20 v20' stroke='%23b8e356' stroke-width='11' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+</head><body data-page="pricing">
+<div id="siteHeader"></div>
+<div class="page-hero"><div class="wrap">
+<p class="crumb"><a href="index.html">Home</a> › Pricing</p><h1>Pricing in plain sight</h1><p>Assessment ৳1,500. Treatment sessions ৳800–2,800 depending on specialty. Packs and memberships for longer recoveries — unused sessions always refundable.</p></div></div>
+<section class="block" style="padding-top:40px"><div class="wrap">
+<div class="sec-head"><p class="eyebrow">Session packs</p><h2>Recover for less</h2>
+<p class="muted">Shareable with family, valid for months, and refundable if you recover faster than expected — as many patients do.</p></div>
+<div class="grid c3" id="packGrid"></div>
+<div class="sec-head" style="margin-top:60px"><p class="eyebrow">Membership</p><h2>For ongoing strength &amp; maintenance</h2></div>
+<div class="grid c2" id="memberGrid"></div>
+
+<div class="split" style="margin-top:64px;align-items:start">
+<div class="card"><p class="eyebrow">Cost estimator</p><h2 style="font-size:1.6rem">What will my recovery cost?</h2>
+<div class="field"><label for="estService">Treatment</label><select class="input" id="estService"></select></div>
+<div class="field"><label for="estSessions">Number of sessions: <b id="estCount"></b></label>
+<input class="input" id="estSessions" type="range" min="1" max="30" value="8" style="padding:0"></div>
+<div class="summary-box" id="estOut"></div>
+<a class="btn lime" href="book.html" style="margin-top:18px">Book an assessment first →</a></div>
+<div><img class="arch" src="images/stretch-guide.jpg" alt="Therapist guiding a stretching session at MoveWell Physio" style="width:100%;height:420px">
+<div class="alert info" style="margin-top:18px">🧾 <b>Insurance &amp; corporate cards:</b> we provide itemised invoices and treatment summaries accepted for reimbursement by most Bangladeshi insurers and employers.</div></div>
+</div>
+</div></section>
+<section class="block forest"><div class="wrap center">
+<p class="eyebrow" style="color:var(--lime)">No referral needed · Uttara, Dhaka</p>
+<h2>Your first step back to moving well</h2>
+<p style="color:#cfe2cb;max-width:620px;margin:0 auto 26px">Book a 60-minute assessment with a senior physiotherapist. Honest plan, honest session estimate, treatment starts the same day.</p>
+<div style="display:flex;gap:13px;justify-content:center;flex-wrap:wrap">
+<a class="btn lime" href="book.html">Book an assessment →</a>
+<a class="btn light" href="tel:+8809612345690">📞 Call 09612-345690</a></div></div></section>
+<div id="siteFooter"></div>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>

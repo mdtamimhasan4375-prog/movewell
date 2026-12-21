@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patient Reviews — MoveWell Physio, Uttara, Dhaka</title>
+<meta name="description" content="Real patient stories from MoveWell Physio, Uttara: back pain, ACL rehab, women's health, stroke recovery and senior balance. 4.9 average from 6,300+ reviews.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23123524'/><path d='M28 72 L62 38 M44 36 h20 v20' stroke='%23b8e356' stroke-width='11' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+</head><body data-page="reviews">
+<div id="siteHeader"></div>
+<div class="page-hero"><div class="wrap">
+<p class="crumb"><a href="index.html">Home</a> › Reviews</p><h1>Patients who move well again</h1><p>4.9 average across 6,300+ verified reviews. Filter by the recovery closest to yours — then start your own story.</p></div></div>
+<section class="block" style="padding-top:40px"><div class="wrap">
+<div class="filter-row" id="revRow"></div>
+<p class="muted" id="revCount"></p>
+<div class="grid c3" id="reviewGrid"></div>
+<div class="split" style="margin-top:60px;align-items:start">
+<div><p class="eyebrow">Share your story</p><h2>Recovered with us?</h2>
+<p class="muted">Your words help the next person with back pain, a torn ACL or a leaky pelvic floor take the first step. Reviews appear here immediately.</p>
+<img class="round" src="images/senior-women.jpg" alt="Senior women enjoying a MoveWell exercise class" style="width:100%;height:320px;margin-top:14px"></div>
+<form id="reviewForm" class="card" novalidate>
+<div class="field"><label for="rvName">Your name *</label><input class="input" id="rvName" placeholder="Full name"></div>
+<div class="grid c2" style="gap:14px">
+<div class="field"><label for="rvService">Treatment you had</label><select class="input" id="rvService"></select></div>
+<div class="field"><label for="rvStars">Your rating</label><select class="input" id="rvStars">
+<option value="5">★★★★★ Excellent</option><option value="4">★★★★☆ Very good</option>
+<option value="3">★★★☆☆ Good</option><option value="2">★★☆☆☆ Fair</option><option value="1">★☆☆☆☆ Poor</option></select></div></div>
+<div class="field"><label for="rvText">Your experience *</label>
+<textarea class="input" id="rvText" rows="4" placeholder="What changed for you? Stairs, sleep, sport, confidence…"></textarea></div>
+<button class="btn lime block" type="submit">Publish my review</button></form>
+</div></div></section>
+<section class="block forest"><div class="wrap center">
+<p class="eyebrow" style="color:var(--lime)">No referral needed · Uttara, Dhaka</p>
+<h2>Your first step back to moving well</h2>
+<p style="color:#cfe2cb;max-width:620px;margin:0 auto 26px">Book a 60-minute assessment with a senior physiotherapist. Honest plan, honest session estimate, treatment starts the same day.</p>
+<div style="display:flex;gap:13px;justify-content:center;flex-wrap:wrap">
+<a class="btn lime" href="book.html">Book an assessment →</a>
+<a class="btn light" href="tel:+8809612345690">📞 Call 09612-345690</a></div></div></section>
+<div id="siteFooter"></div>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
